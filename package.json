@@ -1,0 +1,7 @@
+{
+  "name": "armurerie-fivem",
+  "private": true,
+  "engines": { "node": ">=20.6" },
+  "scripts": { "start": "node --env-file=.env server.js" },
+  "dependencies": { "express": "^4.21.2", "jsonwebtoken": "^9.0.2" }
+}
